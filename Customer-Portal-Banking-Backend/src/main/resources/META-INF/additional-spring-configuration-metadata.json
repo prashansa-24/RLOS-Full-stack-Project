@@ -1,0 +1,12 @@
+{"properties": [
+  {
+    "name": "Spring.security.user.name",
+    "type": "java.lang.String",
+    "description": "A description for 'Spring.security.user.name'"
+  },
+  {
+    "name": "Spring.security.user.password",
+    "type": "java.lang.String",
+    "description": "A description for 'Spring.security.user.password'"
+  }
+]}
